@@ -1,0 +1,60 @@
+{
+  "type": "guardvillagers:slot",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/special_dragonslayer",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/special_hero",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/special_dark_lord",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/special_sunset_wings",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/special_golden_execution",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/special_twinned",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/special_malenia",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/special_ornstein",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/special_lady_maria",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/special_forgotten_trace",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

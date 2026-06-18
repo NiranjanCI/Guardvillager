@@ -1,0 +1,47 @@
+{
+  "type": "guardvillagers:slot",
+  "pools": [
+    {
+    "rolls": 1,
+    "entries": [
+        {
+        "type": "minecraft:item",
+        "name": "immersive_armors:warrior_helmet"
+        }
+    ],
+    "functions": [
+        {
+        "function": "guardvillagers:slot",
+        "slot": "head"
+        }
+    ],
+    "conditions": [
+        {
+        "condition": "minecraft:random_chance",
+        "chance": 1
+        }
+    ]
+    },
+    {
+    "rolls": 1,
+    "entries": [
+        {
+        "type": "minecraft:item",
+        "name": "immersive_armors:warrior_chestplate"
+        }
+    ],
+    "functions": [
+        {
+        "function": "guardvillagers:slot",
+        "slot": "chest"
+        }
+    ],
+    "conditions": [
+        {
+        "condition": "minecraft:random_chance",
+        "chance": 1
+        }
+    ]
+    }
+  ]
+}

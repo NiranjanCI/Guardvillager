@@ -1,0 +1,37 @@
+{
+  "type": "guardvillagers:slot",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "tag",
+          "name": "minecraft:swords",
+          "expand": false,
+          "weight": 30
+        },
+        {
+          "type": "tag",
+          "name": "minecraft:axes",
+          "expand": false,
+          "weight": 20
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:trident",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow",
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:crossbow",
+          "weight": 8
+        }
+      ]
+    }
+  ]
+}

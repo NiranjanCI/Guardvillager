@@ -1,0 +1,65 @@
+{
+  "type": "guardvillagers:slot",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/guards_eclipse_soldier",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/guards_golden_horns",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/guards_chess_board",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/guards_dark_cover",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/guards_spark_of_dawn",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/guards_redeemer",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/guards_gilded_hunt",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/guards_crucible_knight",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/guards_dead_gladiator",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/guards_ronin",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/guards_heavy",
+          "weight": 6
+        }
+      ]
+    }
+  ]
+}

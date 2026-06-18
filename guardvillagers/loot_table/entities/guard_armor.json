@@ -1,0 +1,153 @@
+{
+  "type": "guardvillagers:slot",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/adventurer",
+          "weight": 60
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/guards",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/special",
+          "weight": 10
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biomes": [
+              "stellarity:village",
+              "minecraft:plains",
+              "minecraft:sunflower_plains",
+              "minecraft:snowy_plains"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/guards",
+          "weight": 60
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/adventurer",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/special",
+          "weight": 10
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biomes": [
+              "terralith:fortified_village",
+              "terralith:fortified_desert_village"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/special",
+          "weight": 40
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/adventurer",
+          "weight": 35
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/guards",
+          "weight": 25
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biomes": [
+              "minecraft:end_midlands",
+              "minecraft:end_highlands",
+              "minecraft:end_barrens",
+              "minecraft:the_end",
+              "stellarity:village"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/guards",
+          "weight": 70
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/special",
+          "weight": 30
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:location_check",
+          "predicate": {
+            "biomes": "villager_warship:villager_warship"
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/weapons"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/food"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/arrows"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "type": "guardvillagers:slot",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/adventurer_thief",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/adventurer_warrior",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/adventurer_wandering_wizard",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/adventurer_wandering_magician",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/adventurer_wooden",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/adventurer_leather",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/adventurer_wind_worshipper",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/adventurer_fog_guard",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/adventurer_evening_ghost",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "guardvillagers:entities/armor_sets/adventurer_ronin",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}
